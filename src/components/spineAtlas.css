@@ -1,0 +1,323 @@
+.spine-atlas__panel {
+  margin-bottom: 16px;
+  padding: 16px;
+  border: 1px solid var(--atlas-border);
+  border-radius: 18px;
+  background: var(--atlas-surface);
+}
+
+.spine-atlas h2 {
+  margin: 0 0 4px;
+  color: var(--atlas-text);
+  font-size: 17px;
+  line-height: 1.25;
+}
+
+.spine-atlas h3 {
+  margin: 18px 0 8px;
+  color: var(--atlas-text);
+  font-size: 13px;
+}
+
+.spine-atlas p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.spine-atlas__muted {
+  color: var(--atlas-muted);
+}
+
+.spine-atlas button,
+.spine-atlas select {
+  font-family: inherit;
+}
+
+.spine-atlas button:focus-visible,
+.spine-atlas select:focus-visible,
+.spine-atlas a:focus-visible,
+.spine-atlas summary:focus-visible {
+  outline: 2px solid var(--atlas-accent);
+  outline-offset: 2px;
+}
+
+.spine-atlas__segments {
+  display: flex;
+  gap: 4px;
+  margin: 12px 0;
+  padding: 4px;
+  border-radius: 12px;
+  background: var(--atlas-bg);
+}
+
+.spine-atlas__segments button {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 40px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--atlas-muted);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.spine-atlas__segments button[aria-pressed="true"] {
+  background: var(--atlas-surface2);
+  color: var(--atlas-text);
+  box-shadow: inset 0 0 0 1px var(--atlas-accent);
+}
+
+.spine-atlas__picker {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.spine-atlas__column {
+  display: block;
+  width: 100%;
+}
+
+.spine-atlas__levels {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.spine-atlas__levels li,
+.spine-atlas__levels-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 72px;
+  gap: 6px;
+  align-items: center;
+}
+
+.spine-atlas__levels-head {
+  padding-bottom: 6px;
+  color: var(--atlas-muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.spine-atlas__level {
+  min-height: 34px;
+  padding: 5px 10px;
+  border: 1px solid var(--atlas-border);
+  border-radius: 9px;
+  background: var(--atlas-surface2);
+  color: var(--atlas-text);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: left;
+}
+
+.spine-atlas__level,
+.spine-atlas__levels-head span,
+.spine-atlas__no-disc {
+  white-space: nowrap;
+}
+
+@media (max-width: 360px) {
+  .spine-atlas__picker {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+
+.spine-atlas__level--root {
+  border-radius: 999px;
+  text-align: center;
+}
+
+.spine-atlas__level[data-related="primary"] {
+  border-color: #ff6b35;
+}
+
+.spine-atlas__level[data-related="secondary"] {
+  border-color: #4ecdc4;
+}
+
+.spine-atlas__level[aria-pressed="true"] {
+  border-color: #ff6b35;
+  background: #ff6b35;
+  color: #0a0a0c;
+}
+
+.spine-atlas__no-disc {
+  padding-left: 10px;
+  color: var(--atlas-muted);
+  font-size: 12px;
+}
+
+.spine-atlas__select {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 8px 10px;
+  border: 1px solid var(--atlas-border);
+  border-radius: 10px;
+  background: var(--atlas-surface2);
+  color: var(--atlas-text);
+  font-size: 16px;
+}
+
+.spine-atlas__summary {
+  display: grid;
+  gap: 8px;
+}
+
+.spine-atlas__summary-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.spine-atlas__link {
+  min-height: 32px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: var(--atlas-accent);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.spine-atlas__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.spine-atlas__chip {
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 1px solid #ff6b35;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--atlas-text);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.spine-atlas__chip[data-role="secondary"] {
+  border-color: #4ecdc4;
+}
+
+.spine-atlas__map {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #050608;
+}
+
+.spine-atlas__map svg {
+  display: block;
+  width: 100%;
+}
+
+.spine-atlas__map-label {
+  position: absolute;
+  top: 10px;
+  color: #b7b4af;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.spine-atlas__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 10px 0 0;
+  padding: 0;
+  color: var(--atlas-muted);
+  font-size: 11px;
+  list-style: none;
+}
+
+.spine-atlas__legend span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+}
+
+.spine-atlas__rows {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.spine-atlas__rows > li + li {
+  border-top: 1px solid var(--atlas-border);
+}
+
+.spine-atlas__row {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+  color: var(--atlas-text);
+  cursor: pointer;
+  font-size: 13px;
+  text-align: left;
+}
+
+.spine-atlas__row strong,
+.spine-atlas__row small {
+  display: block;
+}
+
+.spine-atlas__row small {
+  margin-top: 2px;
+  color: var(--atlas-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.spine-atlas__role {
+  flex: 0 0 auto;
+  color: var(--atlas-muted);
+  font-size: 12px;
+  text-align: right;
+}
+
+.spine-atlas details + details {
+  border-top: 1px solid var(--atlas-border);
+}
+
+.spine-atlas summary {
+  padding: 12px 0;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.spine-atlas details p {
+  padding-bottom: 12px;
+  color: var(--atlas-muted);
+}
+
+.spine-atlas__warning {
+  border-color: #e74c3c;
+}

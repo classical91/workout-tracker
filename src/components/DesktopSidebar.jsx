@@ -10,7 +10,7 @@ const groups = [
   },
   {
     label: "RECOVERY",
-    items: ["calm", "sauna", "foam-roller", "trigger-points", "reflexology"],
+    items: ["calm", "sauna", "foam-roller", "trigger-points", "spine-atlas", "reflexology"],
   },
   {
     label: "TRACK & LEARN",

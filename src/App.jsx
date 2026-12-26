@@ -24,6 +24,7 @@ import { SimpleWorkoutsScreen } from "./screens/SimpleWorkoutsScreen.jsx";
 import { BreathingScreen } from "./screens/BreathingScreen.jsx";
 import { FoamRollerScreen } from "./screens/FoamRollerScreen.jsx";
 import { TriggerPointsScreen } from "./screens/TriggerPointsScreen.jsx";
+import { SpineAtlasScreen } from "./screens/SpineAtlasScreen.jsx";
 import { ReflexologyScreen } from "./screens/ReflexologyScreen.jsx";
 import { LogScreen } from "./screens/LogScreen.jsx";
 import { TimerScreen } from "./screens/TimerScreen.jsx";
@@ -312,6 +313,8 @@ export default function App() {
             onRemoveDailyFocus={removeDailyFocus}
           />
         );
+      case "spine-atlas":
+        return <SpineAtlasScreen onBack={goHome} onNavigate={setScreen} />;
       case "reflexology":
         return (
           <ReflexologyScreen
