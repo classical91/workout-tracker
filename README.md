@@ -23,6 +23,7 @@ Wellness Tracker is a single-page wellness app built with React. It provides gui
   - Ohming timer
   - Foam Roller
   - Trigger Points
+  - Spine & Nerve Atlas
   - Progress (stats)
   - Exercise Log
 - Workout Sets flow with three predefined dumbbell routines and user-created custom routines (build via the "New" tab, run through the same checklist, edit or delete when done). The builder supports reordering exercises with up/down controls, and deleting a routine asks for confirmation first. Custom routines persist in `localStorage` (`wellness_custom_workouts`) and checklist progress is keyed by a stable workout id so adding, editing, or deleting one routine never shifts another's saved progress. Editing a routine clears its own checklist progress and its saved plans, since its steps may have changed.
@@ -32,6 +33,7 @@ Wellness Tracker is a single-page wellness app built with React. It provides gui
 - Simple bodyweight workouts checklist.
 - Foam roller technique checklist with tips.
 - Trigger point reference/checklist by body area, opened by an interactive **trigger-point hotspot map**. The final front/back anatomy artwork and dedicated plantar inset carry 54 tappable hotspots across the 19 regions; tapping one asks "Focus on <muscle> today?" and, on yes, adds that specific hotspot (region + side) to today's focuses, where it shows on Home alongside stretch and simple-exercise focuses. Measured source-pixel centres live in `src/data/triggerPointHotspots.js` and are converted to panel percentages at render time, so they hold at any screen size. Two baked anterior-deltoid dots are intentionally display-only because anterior deltoid is not among the 19 curated regions. The dots mark commonly described regions, not exact anatomical coordinates.
+- **Spine & Nerve Atlas** (`#/spine-atlas`): pick any of the 23 discs or 30 nerve roots and see the muscles, movements (myotomes) and skin areas (dermatomes) it usually relates to on a front/back body map, or start from a muscle or movement and work back to its roots. Links into the stretch and trigger-point guides. Each muscle and movement stores its own roots in `src/data/spineAtlas.js` and every other lookup is derived from that; map zones live in `src/data/spineAtlasShapes.js`. Reference only: it logs nothing, and **the anatomy has not been reviewed by a clinician**.
 - Generic countdown timer screen used by Bike, Sauna, and Ohming flows.
 - Breathing screen with multiple breathing patterns.
 - Exercise log view with "Reset Today" (removes only today's entries) and "Clear Log" (removes all) actions. Every completed session is kept, including multiple sessions of the same activity on the same day.

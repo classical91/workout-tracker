@@ -64,6 +64,14 @@ export const activities = [
     desc: "Categorized release guide",
   },
   {
+    id: "spine-atlas",
+    label: "Spine & Nerve Atlas",
+    emoji: "🦴",
+    duration: null,
+    color: "#C77DFF",
+    desc: "Discs, nerves, muscles & movements",
+  },
+  {
     id: "reflexology",
     label: "Reflexology",
     emoji: "🖐️",
